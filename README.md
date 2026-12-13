@@ -100,6 +100,8 @@ The export includes:
 
 Your export is a standard JSON file containing your complete workout history. Back it up, analyze it with your own tools, or use it with third-party services that work with structured fitness data. It's your data—do what you want with it.
 
+To ask Claude or ChatGPT about your Tonal history, see [tonal-ai-examples](https://github.com/curlrequests/tonal-ai-examples): example prompts, real tool outputs and setup for MCP clients.
+
 ## Legal Notice
 
 ### Your Data Rights
