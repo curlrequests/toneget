@@ -4,7 +4,7 @@ Export your personal Tonal workout data to JSON for backup, analysis, or use wit
 
 > ⚠️ **Disclaimer**: This is an unofficial, community-built tool. It is not affiliated with, endorsed by, or connected to Tonal Systems, Inc. in any way. Use at your own risk.
 
-**Want your Tonal data without running a script?** [re:tone](https://www.retone.fit) connects to your Tonal account, keeps your full workout history up to date on a dashboard, and lets ChatGPT or Claude answer questions about your training. Seeing your last 30 days is free. Like ToneGet, it is not affiliated with Tonal.
+**Want your Tonal data without running a script?** [re:tone](https://www.retone.fit/?utm_source=toneget&utm_medium=referral&utm_campaign=readme) connects to your Tonal account, keeps your full workout history up to date on a dashboard, and lets ChatGPT or Claude answer questions about your training. Seeing your last 30 days is free. Like ToneGet, it is not affiliated with Tonal.
 
 ## What This Does
 
